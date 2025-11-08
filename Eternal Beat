@@ -1,0 +1,139 @@
+import React from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+import { Music, Flame, Heart } from "lucide-react";
+
+function IconYouTube(props) {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+      <path d="M23.498 6.186a2.995 2.995 0 0 0-2.106-2.12C19.44 3.5 12 3.5 12 3.5s-7.44 0-9.392.566A2.995 2.995 0 0 0 .502 6.186 31.57 31.57 0 0 0 0 12c.502 5.814 2.106 5.814 2.106 5.814A31.57 31.57 0 0 0 12 20.5s7.44 0 9.392-.566a2.995 2.995 0 0 0 2.106-2.12C24 13.814 24 12 24 12s0-1.814-.502-5.814z" fill="currentColor" />
+      <path d="M9.75 15.02V8.98L15.5 12l-5.75 3.02z" fill="white" />
+    </svg>
+  );
+}
+
+function IconInstagram(props) {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+      <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" strokeWidth="1.5" />
+      <circle cx="12" cy="12" r="3.2" fill="currentColor" />
+      <circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" />
+    </svg>
+  );
+}
+
+function IconSpotify(props) {
+  return (
+    <svg width="24" height="24" viewBox="0 0 168 168" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+      <path d="M84 0C37.6 0 0 37.6 0 84s37.6 84 84 84 84-37.6 84-84S130.4 0 84 0zm38 121.6c-1 1.6-2.8 2.4-4.6 2.4-1 0-2-.2-2.9-.6-16.4-7.8-37.1-9.6-61-5.2-1.9.4-3.8-.8-4.3-2.7-.4-1.9.8-3.8 2.7-4.3 26.7-5.8 49.4-3.6 67.4 6.2 1.8.9 2.5 3.2 1.7 5.2zm6.1-18.9c-1.4 2.2-3.9 3.3-6.4 2.8-1.4-.2-2.8-.6-4.2-1.2-19-8.9-48.2-11.5-71.2-6.3-2 .5-4.1-.6-4.6-2.6-.5-2 .6-4.1 2.6-4.6 25.6-6.8 57.3-4.2 79.8 7.1 2.3 1 3.3 3.9 2 6.8zm.6-20.8c-23.3-11.9-62-12.9-86.7-7.2-2.4.6-4.8-.7-5.5-3.1-.7-2.4.7-4.8 3.1-5.5 27.3-7.2 69-6.1 95.9 8.2 1.8 1 2.5 3.3 1.5 5.1-1 1.9-3.2 2.7-5.2 1.9z" fill="currentColor" />
+    </svg>
+  );
+}
+
+export default function EternalBeatLanding() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-[#1a0b00] via-[#2b0a03] to-[#0d0500] text-amber-50 font-sans">
+      <header className="text-center py-20 bg-gradient-to-b from-[#3b1800]/70 to-transparent">
+        <motion.h1 initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }} className="text-6xl font-extrabold mb-4 text-amber-400 tracking-wide drop-shadow-lg">Eternal Beat</motion.h1>
+        <p className="text-lg max-w-3xl mx-auto text-amber-200 leading-relaxed">Somos un grupo con un corazón ardiente por Jesús, apasionados por llevar Su palabra a través de la música. Creemos que el mensaje del Evangelio puede llegar a cada corazón, sin importar el género musical. Nuestro propósito es edificar, inspirar y avivar la fe de cada oyente, compartiendo canciones que declaran vida, esperanza y el amor eterno de Dios.</p>
+        <div className="mt-8 flex justify-center gap-4">
+          <Button className="bg-amber-500 text-black font-semibold px-6 py-3 rounded-xl shadow-md hover:bg-amber-400 transition-all">Escúchanos</Button>
+          <Button className="border border-amber-400 text-amber-300 hover:bg-amber-800/30 px-6 py-3 rounded-xl">Contáctanos</Button>
+        </div>
+      </header>
+
+      <section className="max-w-6xl mx-auto px-6 py-16 text-center">
+        <motion.h2 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="text-4xl font-bold text-amber-400 mb-6">Nuestra misión</motion.h2>
+        <p className="text-amber-100/90 max-w-3xl mx-auto text-lg">Más que un grupo, somos un movimiento musical que busca despertar fe, esperanza y amor en cada persona. Queremos que cada ritmo sea una experiencia espiritual, una chispa que encienda corazones y conecte generaciones con el fuego de Dios.</p>
+      </section>
+
+      <section className="bg-gradient-to-b from-[#1a0b00]/70 via-[#2b0a03]/60 to-[#1a0b00]/80 py-20">
+        <div className="max-w-6xl mx-auto px-6">
+          <h2 className="text-3xl font-bold text-amber-400 text-center mb-10">El equipo</h2>
+          <div className="grid md:grid-cols-3 gap-10">
+            <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+              <Card className="bg-[#3b1c00]/80 border-none shadow-xl rounded-2xl text-center text-amber-100">
+                <CardContent className="p-8">
+                  <Music className="mx-auto text-amber-400 w-12 h-12 mb-3" aria-hidden />
+                  <h3 className="text-2xl font-semibold mb-2 text-amber-300">Jorge</h3>
+                  <p className="mb-3 text-amber-200/90">Productor Musical</p>
+                  <p className="italic text-amber-100/80">“Cada nota es una oración que asciende al cielo.”</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+
+            <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
+              <Card className="bg-[#431f00]/80 border-none shadow-xl rounded-2xl text-center text-amber-100">
+                <CardContent className="p-8">
+                  <Flame className="mx-auto text-red-500 w-12 h-12 mb-3" aria-hidden />
+                  <h3 className="text-2xl font-semibold mb-2 text-amber-300">Carlos</h3>
+                  <p className="mb-3 text-amber-200/90">Compositor y Productor Ejecutivo</p>
+                  <p className="italic text-amber-100/80">“Transformar el alma con el fuego de cada canción.”</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+
+            <motion.div initial={{ opacity: 0, y: 40 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 1.2 }}>
+              <Card className="bg-[#4b2300]/80 border-none shadow-xl rounded-2xl text-center text-amber-100">
+                <CardContent className="p-8">
+                  <Heart className="mx-auto text-pink-500 w-12 h-12 mb-3" aria-hidden />
+                  <h3 className="text-2xl font-semibold mb-2 text-amber-300">Camilo</h3>
+                  <p className="mb-3 text-amber-200/90">Diseño y Marketing</p>
+                  <p className="italic text-amber-100/80">“Diseñamos cada ritmo para que el amor de Dios se vea y se escuche.”</p>
+                </CardContent>
+              </Card>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-6 py-20">
+        <h2 className="text-3xl font-bold text-center text-amber-400 mb-10">Nuestra Música</h2>
+        <div className="grid md:grid-cols-2 gap-10">
+          <div className="bg-[#2b0a03]/60 p-8 rounded-2xl shadow-lg">
+            <h3 className="text-xl font-semibold mb-2 text-amber-300">GOZAZO</h3>
+            <p className="text-amber-100/90 mb-4">Una canción que proclama vida, esperanza y transformación espiritual.</p>
+            <div className="aspect-video bg-black/40 rounded-lg flex items-center justify-center text-sm text-amber-200/70">[Embed de Spotify / YouTube]</div>
+          </div>
+
+          <div className="bg-[#2b0a03]/60 p-8 rounded-2xl shadow-lg">
+            <h3 className="text-xl font-semibold mb-2 text-amber-300">Próximos lanzamientos</h3>
+            <p className="text-amber-100/90 mb-4">Estamos trabajando en nuevos temas que reflejan la fe y la pasión tropical de Eternal Beat.</p>
+            <ul className="list-disc list-inside text-amber-200/80 space-y-2">
+              <li>“Cielo Abierto” – Fusión pop y adoración.</li>
+              <li>“Mi Refugio” – Estilo urbano cristiano.</li>
+              <li>“Luz del Amanecer” – Balada contemporánea.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#1a0b00]/80 py-20">
+        <div className="max-w-5xl mx-auto px-6 text-center">
+          <h2 className="text-3xl font-bold text-amber-400 mb-6">Contáctanos</h2>
+          <p className="text-amber-100/90 mb-10 max-w-2xl mx-auto">¿Quieres que Eternal Beat haga parte de tu evento o iglesia? Escríbenos y hagamos que la música avive el fuego de Dios en cada lugar.</p>
+
+          <form className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl mx-auto" onSubmit={(e) => e.preventDefault()}>
+            <input placeholder="Nombre" className="p-3 rounded bg-[#2b0a03]/70 text-amber-100 placeholder-amber-400" />
+            <input placeholder="Email" className="p-3 rounded bg-[#2b0a03]/70 text-amber-100 placeholder-amber-400" />
+            <input placeholder="Iglesia / Organización" className="p-3 rounded bg-[#2b0a03]/70 text-amber-100 placeholder-amber-400 md:col-span-2" />
+            <textarea placeholder="Mensaje" rows={4} className="p-3 rounded bg-[#2b0a03]/70 text-amber-100 placeholder-amber-400 md:col-span-2" />
+            <Button className="bg-amber-500 text-black font-semibold md:col-span-2 py-3 rounded-xl hover:bg-amber-400">Enviar mensaje</Button>
+          </form>
+        </div>
+      </section>
+
+      <footer className="border-t border-amber-700/30 py-10 bg-[#0d0500] text-center text-amber-300">
+        <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p>© {new Date().getFullYear()} Eternal Beat — Música con propósito y pasión por Jesús.</p>
+          <div className="flex gap-6 justify-center">
+            <a href="#" aria-label="Instagram" className="hover:text-amber-500"><IconInstagram /></a>
+            <a href="#" aria-label="YouTube" className="hover:text-red-500"><IconYouTube /></a>
+            <a href="#" aria-label="Spotify" className="hover:text-green-500"><IconSpotify /></a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
